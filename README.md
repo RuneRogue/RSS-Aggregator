@@ -450,28 +450,6 @@ go mod vendor      # Create vendor directory
 go mod tidy        # Clean up dependencies
 ```
 
-## 🤝 Contributing
-
-1. Fork the repository
-2. Create a feature branch
-3. Commit your changes
-4. Push to the branch
-5. Open a Pull Request
-
-## 📄 License
-
-This project is open-source and available under the MIT License.
-
-## 👨‍💻 Author
-
-**RuneRogue**
-
-## 🙏 Acknowledgments
-
-- Built following best practices from the Go community
-- Uses SQLC for type-safe SQL queries
-- Inspired by modern RSS aggregation services
-
 ---
 
 **Note**: This is a backend-only service. You'll need to build a frontend or use API clients (like Postman/curl) to interact with it.
